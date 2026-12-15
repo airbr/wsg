@@ -139,10 +139,12 @@ function buildGuideline(guideline, getStars, getImpacts) {
         // for (const [key, value] of Object.entries(element.resources[0])) {
         //     resourcelist += `<li><a href="${value}">${key}</a></li>`;
         // }
+        console.log(element);
         criterialist += `
             <details>
                 <summary><h3>${element.title}</h3></summary>
-                ${element.description}
+                <p><a href="${element.url}">URL for ${element.title} Criteria</a></p>
+                <p>${element.description}</p>
             </details>
         `;
     }
