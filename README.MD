@@ -22,7 +22,7 @@ A lightweight interactive website for exploring the [Web Sustainability Guidelin
    ```
 
 2. **Install dependencies:**  
-   No dependencies required other than a web serve. All code is static HTML, CSS, and JS.
+   No dependencies required other than a web server. All code is static HTML, CSS, and JS.
 
 3. **Run locally:**  
    Use a local server such as below:
